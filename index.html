@@ -4,6 +4,7 @@
 		<title>Mansur Akidah — Full-Stack & Network Systems Engineer</title>
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta name="description" content="Portfolio of Mansur Akidah, a full-stack developer and network/systems engineer in Nairobi, founder of Binakidas Tech and Trade." />
 		<link rel="stylesheet" href="assets/css/main.css" />
 		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
 	</head>
@@ -20,10 +21,10 @@
 						<div class="content">
 							<div class="inner">
 								<h1>Hi, I'm Mansur</h1>
-								<p>A full-stack developer and network/systems engineer building <a href="#work">multi-tenant platforms</a>
-									that tie together billing, telco infrastructure, and payments.<br />
-									Based in Nairobi, working across C#/.NET, React, and the Kenyan fintech &amp; ISP stack —
-									from <a href="#about">MikroTik and FreeRADIUS</a> to M-Pesa integrations.
+								<p>A full-stack developer and network/systems engineer building <a href="#work">solutions people actually use</a>,
+									from multi-tenant platforms at work to my own products under Binakidas Tech &amp; Trade.<br />
+									Based in Nairobi, working across C#/.NET and the Kenyan fintech &amp; ISP stack,
+									and always curious about <a href="#about">what people want and what works for them</a>.
 								</p>
 							</div>
 						</div>
@@ -32,6 +33,7 @@
 								<li><a href="#intro">Intro</a></li>
 								<li><a href="#work">Work</a></li>
 								<li><a href="#stack">Stack</a></li>
+								<li><a href="#next">Next</a></li>
 								<li><a href="#about">About</a></li>
 								<li><a href="#contact">Contact</a></li>
 							</ul>
@@ -46,30 +48,49 @@
 								<h2 class="major">Intro</h2>
 								<span class="image main"><img src="images/pic01.jpg" alt="" /></span>
 								<p>I'm Mansur, a developer and network/systems engineer working at the intersection of software and the
-									infrastructure it runs on. My core focus is <strong>BillSeazy</strong>, a multi-tenant ISP and hotspot
-									management platform — which means my day-to-day spans everything from ASP.NET Core backends and MySQL
-									schema design to MikroTik routers, FreeRADIUS authentication, and M-Pesa payment flows.</p>
-								<p>I like problems that sit between layers: a billing bug that's actually a RADIUS misconfiguration, a slow
-									captive portal that's actually a walled-garden rule, a "simple" dashboard that needs real-time router
-									telemetry behind it. Outside of client and product work, I maintain a handful of side projects spanning
-									e-commerce, fintech, and social apps, and I keep the servers they run on alive with my own CI/CD and
-									monitoring setup. Take a look at some of what I've built below.</p>
+									infrastructure it runs on. My day-to-day spans ASP.NET Core backends and MySQL schema design on one side,
+									and MikroTik routers and M-Pesa payment flows on the other.</p>
+								<p>These days I'm focused on building solutions of my own. Through my registered business,
+									<strong>Binakidas Tech &amp; Trade</strong>, I design, build and run products from first idea to live
+									service, including the servers, the monitoring, and sometimes the cables and routers on site.</p>
+								<p>What drives me is less the technology itself than the question behind it: what do people actually need,
+									and what works for them in practice, not just on a screen? A good product looks right, but it also has to
+									fit the way people pay, connect, sell and live. I like problems that sit between layers: a billing bug that's
+									really a RADIUS misconfiguration, or a slow captive portal that's really a walled-garden rule.</p>
 							</article>
 
 						<!-- Work -->
 							<article id="work">
 								<h2 class="major">My Work</h2>
 								<span class="image main"><img src="images/pic02.jpg" alt="" /></span>
-								<p>A mix of production systems, ISP/telco infrastructure, and side projects — spanning .NET, Node, and React:</p>
+								<p>A mix of products I own, systems I build for work and clients, and projects that taught me something new.
+									Each one links to a write-up with more detail.</p>
+
+								<h3>Binakidas Tech &amp; Trade</h3>
 								<ul>
-									<li><strong>BillSeazy:</strong> A multi-tenant ISP &amp; hotspot billing platform tying together MikroTik routers, FreeRADIUS, and M-Pesa (Daraja STK push). Covers router management with AES-256 credential encryption, live session monitoring, revenue analytics, bulk SMS, and full WiFi hotspot lifecycle automation (purchase → RADIUS provisioning → session management → expiry). Built with C#/.NET, ASP.NET Core, EF Core, MySQL, KnockoutJS, and AdminLTE.</li>
-									<li><a href="https://g-hut-eight.vercel.app/" target="_blank"><strong>GearHut:</strong></a> A responsive e-commerce platform for phone and laptop accessories, currently being extended with a structured, category-scoped product-specification system (attributes, highlights, package contents) for an Amazon-style product detail experience.</li>
-									<li><strong>USSD Rendering System:</strong> A multi-carrier USSD platform (Onfon, Africa's Talking) handling session state, phone number normalization for Kenyan MSISDNs, saved inputs/favourites, and an in-progress analytics dashboard tracking completion rates, drop-off funnels, and navigation paths.</li>
-									<li><strong>Real Estate &amp; Smart Meter Backend:</strong> ASP.NET Core Razor Pages backend for tenant billing and water/smart-meter reporting — reconciliation logic for metered readings, running-balance reporting, and a companion .NET worker service (ManualReadings) that syncs and validates external meter data.</li>
-									<li><strong>Tujikaze:</strong> A React/TypeScript app for a family chama (self-help group) — member dashboards, M-Pesa billing, PDF minutes export, and Google Drive-backed shared memories — being extended into a multi-tenant platform for multiple families.</li>
-									<li><strong>Habibty:</strong> A couples date-planning app with a React/TypeScript/Supabase stack, full product design, and row-level-security-backed multi-user data model.</li>
+									<li><a href="#" target="_blank" rel="noopener"><strong>Instant WiFi service:</strong></a> A hotspot and PPPoE WiFi service built on MikroTik routers and FreeRADIUS, with a package-setup interface for defining plans and prices. It covers the whole chain, from setting up the router and network on site to the software that sells and manages access.</li>
+									<li><a href="https://g-hut-eight.vercel.app/" target="_blank" rel="noopener"><strong>GearHut:</strong></a> A responsive e-commerce platform for phone and laptop accessories, being extended with a category-scoped product-specification system for an Amazon-style product detail experience, plus a reusable notification service (email, SMS, WhatsApp) behind it.</li>
+									<li><a href="#" target="_blank" rel="noopener"><strong>Tujikaze:</strong></a> A React/TypeScript app for a family chama (self-help group) with member dashboards, M-Pesa billing, PDF minutes export, and Google Drive-backed shared memories, being extended into a multi-tenant platform for many families.</li>
+									<li><a href="#" target="_blank" rel="noopener"><strong>Habibty:</strong></a> A couples date-planning app on React, TypeScript and Supabase, with full product design and a row-level-security-backed multi-user data model.</li>
+									<li><a href="#" target="_blank" rel="noopener"><strong>PriceWise:</strong></a> A grocery price-tracking app that scans receipts and matches products across stores.</li>
 								</ul>
-								<p>Each of these has pushed me somewhere new — deeper into networking protocols on one end, product and UI design on the other. I'm always happy to talk through the trade-offs behind any of them.</p>
+
+								<h3>Work &amp; client systems</h3>
+								<ul>
+									<li><a href="#" target="_blank" rel="noopener"><strong>ISP &amp; Hotspot Billing Platform:</strong></a> A multi-tenant billing system tying together MikroTik routers, FreeRADIUS, and M-Pesa (Daraja STK push). Beyond the software, it meant going to the ground to plan and set up the network topology the platform runs on. Covers router management with AES-256 credential encryption, live session monitoring, revenue analytics, bulk SMS, and the full WiFi hotspot lifecycle (purchase → RADIUS provisioning → session management → expiry).</li>
+									<li><a href="#" target="_blank" rel="noopener"><strong>Captive Portal QR Deals &amp; Promo Engine:</strong></a> An extension where ISPs generate QR deals that customers scan on the portal to claim offers, backed by an ISP-scoped promotion and compensation engine with rules, claims, and automatic reconnection.</li>
+									<li><a href="#" target="_blank" rel="noopener"><strong>Real Estate &amp; Smart Meter Backend:</strong></a> ASP.NET Core backend for tenant billing and water/smart-meter reporting, with reconciliation logic for metered readings, running-balance reports, and a companion .NET worker service that syncs and validates external meter data.</li>
+									<li><a href="#" target="_blank" rel="noopener"><strong>USSD Rendering System:</strong></a> A multi-carrier USSD platform (Onfon, Africa's Talking) handling session state, Kenyan MSISDN normalization, saved inputs/favourites, and an analytics dashboard for completion rates, drop-off funnels, and navigation paths.</li>
+									<li><a href="#" target="_blank" rel="noopener"><strong>SalesTrack Sync:</strong></a> A .NET MAUI mobile app with local SQLite that delta-syncs to a Python Flask + MySQL server, including conflict handling and role/user reconciliation.</li>
+									<li><a href="#" target="_blank" rel="noopener"><strong>Payment Gateway:</strong></a> A shared payments layer on EF Core and MySQL with transaction and transaction-lock entities that prevent duplicate or concurrent processing of the same payment.</li>
+									<li><a href="#" target="_blank" rel="noopener"><strong>Monitoring &amp; Alerting:</strong></a> Prometheus, Grafana and Alertmanager setup tracking float account balances and service health, with state-based alerts routed to contacts and a team chat channel.</li>
+								</ul>
+
+								<h3>Academic</h3>
+								<ul>
+									<li><a href="#" target="_blank" rel="noopener"><strong>Sacco Management System:</strong></a> A university project built with Java and Spring Boot for managing members, contributions and loans in a savings cooperative.</li>
+								</ul>
+								<p>Each of these has pushed me somewhere new, from networking protocols at one end to product and UI design at the other. I'm always happy to talk through the trade-offs behind any of them.</p>
 							</article>
 
 						<!-- Stack -->
@@ -78,31 +99,56 @@
 								<span class="image main"><img src="images/pic03.jpg" alt="" /></span>
 								<p>Technologies and areas I work in regularly:</p>
 								<ul>
-									<li><strong>Backend:</strong> C#, ASP.NET Core, Entity Framework Core, Node.js/Express, MySQL, SQL Server, Dapper</li>
-									<li><strong>Frontend:</strong> React, TypeScript, KnockoutJS, Bootstrap 5, AdminLTE, DataTables, ApexCharts/Chart.js</li>
-									<li><strong>Networking &amp; Telco Infrastructure:</strong> MikroTik RouterOS, FreeRADIUS, PPPoE &amp; hotspot billing, captive portals, WireGuard, RFC 3576 CoA/Disconnect</li>
-									<li><strong>Payments &amp; Kenyan Integrations:</strong> M-Pesa Daraja (STK Push), Africa's Talking (USSD/SMS), Onfon USSD gateway</li>
-									<li><strong>DevOps:</strong> GitHub Actions CI/CD, DigitalOcean droplet management, nginx, Prometheus/Alertmanager/Blackbox Exporter, Linux administration</li>
-									<li><strong>Other:</strong> Supabase/PostgreSQL, product &amp; schema design, RESTful API design</li>
+									<li><strong>Backend:</strong> C#, ASP.NET Core, Entity Framework Core, Node.js/Express, Python/Flask, Java/Spring Boot, MySQL, SQL Server, Dapper</li>
+									<li><strong>Frontend &amp; Mobile:</strong> React, TypeScript, KnockoutJS, Bootstrap 5, AdminLTE, DataTables, ApexCharts/Chart.js, .NET MAUI</li>
+									<li><strong>Networking &amp; Telecom Infrastructure:</strong> MikroTik RouterOS, FreeRADIUS, PPPoE &amp; hotspot billing, captive portals, network topology design and on-site setup, WireGuard, RFC 3576 CoA/Disconnect</li>
+									<li><strong>Payments &amp; Kenyan Integrations:</strong> M-Pesa Daraja (STK Push), Airtel Money, Africa's Talking (USSD/SMS), Onfon USSD gateway</li>
+									<li><strong>DevOps:</strong> GitHub Actions CI/CD, Docker, DigitalOcean droplet management, nginx, Prometheus/Grafana/Alertmanager, Linux administration</li>
+									<li><strong>Other:</strong> Supabase/PostgreSQL, multi-tenant architecture, product &amp; schema design, RESTful API design</li>
 								</ul>
+							</article>
+
+						<!-- Next -->
+							<article id="next">
+								<h2 class="major">What's Next</h2>
+								<span class="image main"><img src="images/pic01.jpg" alt="" /></span>
+								<p>Building systems both at work and on my own projects has taught me how software behaves under real
+									conditions: payments that arrive twice, routers that drop offline, tenants whose data must never mix.
+									I've learned most of it by solving the problem in front of me, and I want to keep going deeper on the
+									principles behind those problems.</p>
+								<p>The areas I'm most drawn to:</p>
+								<ul>
+									<li><strong>Distributed systems and reliability:</strong> consistency, idempotency and failure handling in payment and sync pipelines.</li>
+									<li><strong>Computer networks and telecom software:</strong> the protocols and architectures behind ISP and mobile-network services.</li>
+									<li><strong>Data and systems design:</strong> scalable multi-tenant architectures, and analytics built on operational data.</li>
+								</ul>
+								<p>The road ahead is mostly more building: growing Binakidas Tech &amp; Trade into a home for products people
+									rely on. Postgraduate study is one of the steps I plan to take along the way.</p>
 							</article>
 
 						<!-- About -->
 							<article id="about">
 								<h2 class="major">About</h2>
 								<span class="image main"><img src="images/pic03.jpg" alt="" /></span>
-								<p>I hold a Bachelor of Information Technology from JKUAT, and currently work at Leizam Ventures. My path into
-									engineering started with straightforward web development, but building an ISP billing platform pulled me
-									steadily into networking and telecom protocols — and I've stayed there since. I like that BillSeazy forces
-									me to think across the whole stack: a support ticket can start in a Razor Page and end in a MikroTik CLI
-									session.</p>
-								<p>Outside of code, I play chess and enjoy cognitive games and puzzles that exercise logical reasoning —
-									not too different from debugging a RADIUS auth flow at 11pm.</p>
+								<p>I hold a Bachelor of Information Technology from JKUAT and currently work at Leizam Ventures. My path into
+									engineering started with straightforward web development, but the projects I've taken on since have taught
+									me far more than any single course could, and they keep pulling me across disciplines.</p>
+								<p>Building an ISP billing platform wasn't only a software job. I had to go to the ground and set up the network
+									topology it runs on, so a support ticket could start in a Razor Page and end in a MikroTik CLI session.
+									Working on a real estate system changed how I think about property itself, and what it takes to run one:
+									tenants, meters, arrears, maintenance and the people behind each of them.</p>
+								<p>Building different systems for different clients has put me in a good position to sit between the technical
+									edge and the customer, and to be the bridge between them. I can talk to the person using the product and to the
+									router, database or payment API behind it, and translate between the two.</p>
+								<p>Outside of code, I play basketball and chess, and I enjoy swimming, driving and reading. Riding my bike is
+									my favourite of all, and I enjoy puzzles and cognitive games that exercise logical reasoning, which isn't
+									far from debugging a RADIUS auth flow at 11pm.</p>
 								<p>My approach to development is guided by these principles:</p>
 								<ul>
-									<li><strong>Understand before you build:</strong> I like to understand trade-offs and match existing patterns before writing new code.</li>
+									<li><strong>Understand people before you build:</strong> I start from what people need and how things really work for them, then match the solution to it.</li>
 									<li><strong>Iterative and pragmatic:</strong> I favor targeted, well-scoped changes over large rewrites.</li>
-									<li><strong>Own the whole path:</strong> from database schema to the CI/CD pipeline and the server it deploys to.</li>
+									<li><strong>Own the whole path:</strong> from database schema to the CI/CD pipeline, the server it deploys to, and the router on the wall.</li>
+									<li><strong>Keep learning in the open:</strong> I pick up new tools by building real things with them, from Docker to mobile money APIs.</li>
 								</ul>
 								<p>Let's connect and create something amazing together!</p>
 							</article>
@@ -110,6 +156,7 @@
 						<!-- Contact -->
 							<article id="contact">
 								<h2 class="major">Contact</h2>
+								<p>Looking for someone to build or fix something, curious about a project, or just saying hello? Send a message or find me on the links below.</p>
 								<form method="post" action="#">
 									<div class="fields">
 										<div class="field half">
@@ -141,7 +188,7 @@
 
 				<!-- Footer -->
 					<footer id="footer">
-						<p class="copyright">&copy; Akidah. Design By: <a href="https://github.com/MansurAkidah">Me</a>.</p>
+						<p class="copyright">&copy; Akidah &middot; Binakidas Tech &amp; Trade. Design By: <a href="https://github.com/MansurAkidah">Me</a>.</p>
 					</footer>
 
 			</div>
